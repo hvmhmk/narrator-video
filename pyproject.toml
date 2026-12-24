@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "narrator-video"
+version = "1.0.0"
+description = "Narasi voice over otomatis dari video mentah, tanpa subtitle"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "faster-whisper>=1.0.3",
+    "edge-tts>=6.1.9",
+    "httpx>=0.27.0",
+    "numpy>=1.26.0",
+]
+
+[project.scripts]
+narrator = "narrator.cli:entry"
+narrator-gui = "narrator.gui:main"
+narrator-web = "narrator.web:main"
+
+[tool.setuptools.packages.find]
+include = ["narrator*"]
