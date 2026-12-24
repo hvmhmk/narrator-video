@@ -1,5 +1,7 @@
 # narrator-video
 
+[![test](https://github.com/hvmhmk/narrator-video/actions/workflows/test.yml/badge.svg)](https://github.com/hvmhmk/narrator-video/actions/workflows/test.yml)
+
 Narasi voice over otomatis dari video mentah. Tanpa subtitle, tanpa naskah manual.
 
 Pipeline: deteksi potongan gambar → dengar isi video (atau tonton gambarnya) →
