@@ -1,0 +1,24 @@
+{
+  "mode": "auto",
+  "scene_threshold": 0.32,
+  "max_block": 8.0,
+  "whisper_model": "small",
+  "language": "id",
+
+  "vision_base": "https://api.mistral.ai/v1",
+  "vision_model": "pixtral-large-latest",
+  "vision_key": "ISI_SENDIRI",
+
+  "llm_base": "https://api.mistral.ai/v1",
+  "llm_model": "mistral-large-latest",
+  "llm_key": "ISI_SENDIRI",
+
+  "tts_voice": "id-ID-ArdiNeural",
+  "tts_rate": "+0%",
+  "tts_gain_db": 1.5,
+
+  "music_file": "",
+  "music_gain_db": -16.0,
+
+  "presets_file": "presets.json"
+}
